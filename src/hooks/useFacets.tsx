@@ -66,12 +66,12 @@ function sortFacetRecord(
       sorted[key] = unsorted[key]
     }
   }
-  // Add any extra keys from unsorted not in fallback
+  /*// Add any extra keys from unsorted not in fallback
   for (const key of Object.keys(unsorted)) {
     if (!(key in sorted)) {
       sorted[key] = unsorted[key]
     }
-  }
+  }*/
   return sorted
 }
 
